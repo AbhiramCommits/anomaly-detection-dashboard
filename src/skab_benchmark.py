@@ -49,7 +49,7 @@ def isolation_forest(train, test):
 
 
 def windows(x):
-    return np.stack([x[i : i + SEQ_LEN] for i in range(len(x) - SEQ_LEN + 1)]).astype("float32")
+    return np.stack([x[i:i + SEQ_LEN] for i in range(len(x) - SEQ_LEN + 1)]).astype("float32")
 
 
 def row_errors(model, x):
@@ -58,8 +58,8 @@ def row_errors(model, x):
     errors = np.square(model.predict(batch, batch_size=512, verbose=0) - batch).mean(axis=2)
     total, count = np.zeros(len(x)), np.zeros(len(x))
     for start, window in enumerate(errors):
-        total[start : start + SEQ_LEN] += window
-        count[start : start + SEQ_LEN] += 1
+        total[start:start + SEQ_LEN] += window
+        count[start:start + SEQ_LEN] += 1
     return total / count
 
 
