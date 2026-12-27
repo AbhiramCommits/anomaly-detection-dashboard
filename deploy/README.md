@@ -31,7 +31,7 @@ ssh -i your-key.pem ubuntu@<public-ipv4-dns>
 ## Step 3 — Clone the Repository
 
 ```bash
-git clone https://github.com/your-org/anomaly-detection-dashboard.git
+git clone https://github.com/AbhiramCommits/anomaly-detection-dashboard.git
 cd anomaly-detection-dashboard
 ```
 
