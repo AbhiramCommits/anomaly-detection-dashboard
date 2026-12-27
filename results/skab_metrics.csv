@@ -1,0 +1,4 @@
+model,precision,recall,f1,false_alarm_rate
+Isolation Forest,0.7368,0.5857,0.6526,0.2422
+LSTM Autoencoder,0.6743,0.872,0.7605,0.4878
+Flag everything,0.5366,1.0,0.6984,1.0
